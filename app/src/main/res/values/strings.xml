@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">StayAwake</string>
+    <string name="accessibility_description">Menghitung aktivitas interaksi layar untuk pengingat StayAwake.</string>
+</resources>
